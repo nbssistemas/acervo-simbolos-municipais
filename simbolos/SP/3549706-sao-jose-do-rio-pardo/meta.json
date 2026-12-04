@@ -1,0 +1,26 @@
+{
+  "municipio": "São José do Rio Pardo",
+  "uf": "SP",
+  "codigo_ibge": "3549706",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg"
+        }
+      ],
+      "instituido_por": null,
+      "fonte_oficial": null,
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": null
+      },
+      "observacao": null,
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

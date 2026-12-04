@@ -1,0 +1,27 @@
+{
+  "municipio": "Barra Bonita",
+  "uf": "SP",
+  "codigo_ibge": "3505302",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg",
+          "gerada": true
+        }
+      ],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.barrabonita.sp.gov.br/barrabonita/hino-bandeira-e-brasao",
+      "vetorizacao": {
+        "autor": "Prefeitura Municipal de Barra Bonita",
+        "licenca": null,
+        "origem": "https://barrabonita.sp.gov.br/storage/download/brasaocdr.zip"
+      },
+      "observacao": "Convertido do arquivo vetorial oficial (CorelDRAW) publicado pela Prefeitura.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

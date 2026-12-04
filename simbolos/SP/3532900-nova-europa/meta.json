@@ -1,0 +1,21 @@
+{
+  "municipio": "Nova Europa",
+  "uf": "SP",
+  "codigo_ibge": "3532900",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": null,
+      "fonte_oficial": "https://novaeuropa.sp.gov.br/",
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": "https://novaeuropa.sp.gov.br/images/logo-2.png"
+      },
+      "observacao": "Recortado do logotipo publicado no site oficial. Vetorização automática a partir de imagem rasterizada oficial, pode conter imperfeições.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

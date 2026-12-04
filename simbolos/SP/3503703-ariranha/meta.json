@@ -1,0 +1,21 @@
+{
+  "municipio": "Ariranha",
+  "uf": "SP",
+  "codigo_ibge": "3503703",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.pmariranha.com.br/paginas/brasao",
+      "vetorizacao": {
+        "autor": null,
+        "licenca": null,
+        "origem": "https://www.pmariranha.com.br/uploads/images/ede7ac3d86b85b0c46c4b689e60d87a3.png"
+      },
+      "observacao": "Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

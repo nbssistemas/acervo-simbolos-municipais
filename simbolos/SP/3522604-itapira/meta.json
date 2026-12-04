@@ -1,0 +1,26 @@
+{
+  "municipio": "Itapira",
+  "uf": "SP",
+  "codigo_ibge": "3522604",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg"
+        }
+      ],
+      "instituido_por": "Lei Municipal nº 972, de 3 de setembro de 1970",
+      "fonte_oficial": "https://itapira.sp.gov.br/cidade-de-itapira/simbolos-municipais/1",
+      "vetorizacao": {
+        "autor": "Prefeitura Municipal de Itapira",
+        "licenca": null,
+        "origem": "https://itapira.sp.gov.br/imagens/files/Bras%C3%A3o%20de%20Itapira.rar"
+      },
+      "observacao": "Instituído originalmente pela Lei Municipal nº 274, de 11 de outubro de 1956. Arquivos extraídos do PDF vetorial oficial publicado pela Prefeitura.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

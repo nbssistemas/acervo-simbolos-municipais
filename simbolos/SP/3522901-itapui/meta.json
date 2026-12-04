@@ -1,0 +1,21 @@
+{
+  "municipio": "Itapuí",
+  "uf": "SP",
+  "codigo_ibge": "3522901",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.itapui.sp.gov.br/",
+      "vetorizacao": {
+        "autor": null,
+        "licenca": null,
+        "origem": "https://www.itapui.sp.gov.br/img/logo_rodape.png"
+      },
+      "observacao": "Recortado do logotipo publicado no site oficial. Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

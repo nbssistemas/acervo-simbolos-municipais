@@ -1,0 +1,26 @@
+{
+  "municipio": "Santa Cruz da Conceição",
+  "uf": "SP",
+  "codigo_ibge": "3546207",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg"
+        }
+      ],
+      "instituido_por": "Lei Orgânica do Município, art. 3º",
+      "fonte_oficial": "https://santacruzdaconceicao.sp.gov.br/municipio/conheca-nossa-cidade/simbolos-municipais/",
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": null
+      },
+      "observacao": "A versão preto e branco é uma vetorização automática, pode conter imperfeições. Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

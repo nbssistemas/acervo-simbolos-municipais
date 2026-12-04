@@ -1,0 +1,110 @@
+---
+import Base from '../../layouts/Base.astro';
+import { municipios, NOMES_TIPO, link, type Municipio } from '../../lib/acervo';
+
+export function getStaticPaths() {
+  return municipios.map((m) => ({ params: { slug: m.slug }, props: { m } }));
+}
+
+const { m } = Astro.props as { m: Municipio };
+const nomeArquivo = (arquivo: string) => `${m.slug}-${m.uf.toLowerCase()}-${arquivo}`;
+---
+
+<Base titulo={`${m.municipio} (${m.uf})`}>
+  <a class="voltar" href={link()}>← Todos os municípios</a>
+  <h1>{m.municipio} <span>{m.uf}</span></h1>
+  <p class="ibge">Código IBGE {m.codigo_ibge}</p>
+
+  <div class="simbolos">
+    {
+      m.simbolos.map((s) => (
+        <section>
+          <h2>{NOMES_TIPO[s.tipo] ?? s.tipo}</h2>
+          {s.observacao && <p class="obs">{s.observacao}</p>}
+          <dl>
+            {s.instituido_por && (<><dt>Instituído por</dt><dd>{s.instituido_por}</dd></>)}
+            {s.fonte_oficial && (<><dt>Fonte oficial</dt><dd><a href={s.fonte_oficial} rel="noopener">{new URL(s.fonte_oficial).hostname}</a></dd></>)}
+            {s.vetorizacao?.autor && (
+              <>
+                <dt>Vetorização</dt>
+                <dd>
+                  {s.vetorizacao.origem ? <a href={s.vetorizacao.origem} rel="noopener">{s.vetorizacao.autor}</a> : s.vetorizacao.autor}
+                  {s.vetorizacao.licenca && ` · ${s.vetorizacao.licenca}`}
+                </dd>
+              </>
+            )}
+            {s.atualizado_em && (<><dt>Atualizado em</dt><dd>{s.atualizado_em.split('-').reverse().join('/')}</dd></>)}
+          </dl>
+          <ul class="variacoes">
+            {s.arquivos.map((v) => (
+              <li>
+                <div class="moldura"><img src={v.url} alt={`${NOMES_TIPO[s.tipo] ?? s.tipo} de ${m.municipio} – ${v.nome}`} loading="lazy" /></div>
+                <span class="rotulo">
+                  {v.nome}
+                  {v.gerada && (
+                    <span class="gerada" title="Versão gerada a partir da versão colorida; não é uma versão oficial do município.">
+                      versão gerada
+                    </span>
+                  )}
+                </span>
+                <a class="baixar" href={v.url} download={nomeArquivo(v.arquivo)}>Baixar {v.arquivo.split('.').pop()!.toUpperCase()}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </div>
+
+  <p class="aviso">
+    Algo incorreto neste município?{' '}
+    <a href={`https://github.com/nbssistemas/acervo-simbolos-municipais/issues/new?title=${encodeURIComponent(`${m.municipio} (${m.uf})`)}`}>Informe aqui</a>.
+  </p>
+</Base>
+
+<style>
+  .voltar { font-size: 0.875rem; text-decoration: none; }
+  h1 { margin: 16px 0 0; font-size: 1.75rem; }
+  h1 span { color: var(--suave); font-weight: 400; }
+  .ibge { margin: 0 0 24px; color: var(--suave); font-size: 0.875rem; }
+  h2 { font-size: 1.125rem; margin: 0 0 8px; }
+  .obs {
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    border-left: 3px solid #d9a400;
+    background: var(--superficie);
+    font-size: 0.875rem;
+  }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 0.875rem; margin: 0 0 20px; }
+  dt { color: var(--suave); }
+  dd { margin: 0; overflow-wrap: anywhere; }
+  .variacoes {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  .variacoes li { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+  .variacoes .moldura { width: 100%; aspect-ratio: 1; padding: 20px; }
+  .rotulo { font-weight: 600; font-size: 0.9375rem; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .gerada {
+    font-weight: 500;
+    font-size: 0.75rem;
+    padding: 1px 8px;
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    color: var(--suave);
+  }
+  .baixar {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background: var(--superficie);
+    text-decoration: none;
+    font-size: 0.8125rem;
+  }
+  .aviso { margin-top: 32px; color: var(--suave); font-size: 0.875rem; }
+</style>

@@ -1,0 +1,21 @@
+{
+  "municipio": "Bebedouro",
+  "uf": "SP",
+  "codigo_ibge": "3506102",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": "Lei Municipal nº 795, de 6 de novembro de 1970",
+      "fonte_oficial": "https://www.bebedouro.sp.gov.br/portal/index.php/bebedouro/hino-e-bandeira",
+      "vetorizacao": {
+        "autor": null,
+        "licenca": null,
+        "origem": "https://www.bebedouro.sp.gov.br/portal/novo/public/storage/general/brasao-alta.png"
+      },
+      "observacao": "Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

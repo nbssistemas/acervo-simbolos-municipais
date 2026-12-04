@@ -1,0 +1,27 @@
+{
+  "municipio": "Itariri",
+  "uf": "SP",
+  "codigo_ibge": "3523305",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg",
+          "gerada": true
+        }
+      ],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.itariri.sp.gov.br/portal/servicos/1004/simbolos-do-municipio/",
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": null
+      },
+      "observacao": "Vetorização automática a partir de imagem rasterizada, pode conter imperfeições.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

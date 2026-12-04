@@ -1,0 +1,101 @@
+---
+import { link } from '../lib/acervo';
+
+interface Props {
+  titulo?: string;
+}
+const { titulo } = Astro.props;
+const nome = 'Acervo de Símbolos Municipais';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Brasões e bandeiras de municípios brasileiros, com referência às fontes oficiais." />
+    <title>{titulo ? `${titulo} · ${nome}` : nome}</title>
+  </head>
+  <body>
+    <header>
+      <a class="marca" href={link()}>{nome}</a>
+      <a href="https://github.com/nbssistemas/acervo-simbolos-municipais">GitHub</a>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <p>
+        Acervo de referência <strong>sem vínculo com nenhum órgão público</strong>. Os símbolos pertencem aos
+        respectivos municípios, e sua presença aqui não autoriza o uso. Consulte a legislação municipal antes de
+        utilizá-los.
+      </p>
+      <p>
+        Encontrou um erro ou representa um município?{' '}
+        <a href="https://github.com/nbssistemas/acervo-simbolos-municipais/issues/new">Abra uma issue</a>.
+        · Mantido por <a href="https://www.nbsnet.com.br">NBS Sistemas</a>.
+      </p>
+    </footer>
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    --fundo: #f7f7f5;
+    --superficie: #ffffff;
+    --texto: #1c1c1a;
+    --suave: #6b6b66;
+    --borda: #e2e2dc;
+    --destaque: #1f5fbf;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fundo: #151514;
+      --superficie: #1f1f1d;
+      --texto: #ececea;
+      --suave: #9a9a94;
+      --borda: #33332f;
+      --destaque: #7aa7ec;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  a { color: var(--destaque); }
+  header, main, footer { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  .marca { font-weight: 700; color: var(--texto); text-decoration: none; }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    padding-bottom: 32px;
+    border-top: 1px solid var(--borda);
+    font-size: 0.875rem;
+    color: var(--suave);
+  }
+  .moldura {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Impede que o tamanho da imagem estique a moldura além da proporção definida. */
+    min-height: 0;
+    overflow: hidden;
+    /* Quadriculado de transparência, sempre claro, para os símbolos em preto continuarem visíveis. */
+    background: repeating-conic-gradient(#e8e8e2 0 25%, #fbfbf9 0 50%) 0 0 / 16px 16px;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+  }
+  .moldura img { display: block; width: 100%; height: 100%; object-fit: contain; }
+</style>

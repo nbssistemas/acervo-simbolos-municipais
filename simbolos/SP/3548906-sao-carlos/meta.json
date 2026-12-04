@@ -1,0 +1,34 @@
+{
+  "municipio": "São Carlos",
+  "uf": "SP",
+  "codigo_ibge": "3548906",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg"
+        },
+        {
+          "nome": "Preto e branco 2",
+          "arquivo": "brasao-preto-e-branco-2.svg"
+        },
+        {
+          "nome": "Preto e branco 3",
+          "arquivo": "brasao-preto-e-branco-3.svg"
+        }
+      ],
+      "instituido_por": null,
+      "fonte_oficial": null,
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": null
+      },
+      "observacao": null,
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

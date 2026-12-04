@@ -1,0 +1,21 @@
+{
+  "municipio": "Pompéia",
+  "uf": "SP",
+  "codigo_ibge": "3540002",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.pompeia.sp.gov.br/",
+      "vetorizacao": {
+        "autor": "Prefeitura Municipal de Pompéia",
+        "licenca": null,
+        "origem": "https://www.pompeia.sp.gov.br/img/logo_rodape.svg"
+      },
+      "observacao": "Extraído do logotipo vetorial oficial (SVG) publicado no site da Prefeitura.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

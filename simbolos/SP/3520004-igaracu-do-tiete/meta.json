@@ -1,0 +1,21 @@
+{
+  "municipio": "Igaraçu do Tietê",
+  "uf": "SP",
+  "codigo_ibge": "3520004",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.igaracudotiete.sp.gov.br/",
+      "vetorizacao": {
+        "autor": null,
+        "licenca": null,
+        "origem": "https://www.igaracudotiete.sp.gov.br/img/brasao-rodape.png"
+      },
+      "observacao": "Recortado do logotipo publicado no site oficial. Removida a borda decorativa do logotipo, que não faz parte do brasão. Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

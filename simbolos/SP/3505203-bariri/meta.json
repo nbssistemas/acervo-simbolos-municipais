@@ -1,0 +1,21 @@
+{
+  "municipio": "Bariri",
+  "uf": "SP",
+  "codigo_ibge": "3505203",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": "Lei Municipal nº 3.088/2000",
+      "fonte_oficial": "https://www.bariri.sp.gov.br/portal/servicos/1003/simbolos-oficiais/",
+      "vetorizacao": {
+        "autor": null,
+        "licenca": null,
+        "origem": "https://www.bariri.sp.gov.br/img/brasao_rodape.png"
+      },
+      "observacao": "Recortado do logotipo publicado no site oficial. Removida a borda decorativa do logotipo, que não faz parte do brasão. Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

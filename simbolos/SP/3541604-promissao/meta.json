@@ -1,0 +1,21 @@
+{
+  "municipio": "Promissão",
+  "uf": "SP",
+  "codigo_ibge": "3541604",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.png",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": null,
+      "fonte_oficial": "https://www.promissao.sp.gov.br/",
+      "vetorizacao": {
+        "autor": null,
+        "licenca": null,
+        "origem": "https://www.promissao.sp.gov.br/img/brasao-rodape.png"
+      },
+      "observacao": "Recortado do logotipo publicado no site oficial. Imagens em PNG são rasterizadas e de baixa qualidade; aguardam vetorização.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

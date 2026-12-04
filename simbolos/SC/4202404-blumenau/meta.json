@@ -1,0 +1,27 @@
+{
+  "municipio": "Blumenau",
+  "uf": "SC",
+  "codigo_ibge": "4202404",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [
+        {
+          "nome": "Preto e branco",
+          "arquivo": "brasao-preto-e-branco.svg",
+          "gerada": true
+        }
+      ],
+      "instituido_por": "Lei Municipal nº 19, de 1948",
+      "fonte_oficial": "https://blumenau.sc.gov.br/eficiente/sites/blumenau/secao/simbolos-civicos",
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": null
+      },
+      "observacao": "Adotado por lei de 1936 e restabelecido pela Lei Municipal nº 19, de 1948; a página oficial cita duas datas para essa lei (1º e 21 de junho).",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}

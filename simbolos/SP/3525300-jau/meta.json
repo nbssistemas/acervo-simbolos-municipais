@@ -1,0 +1,21 @@
+{
+  "municipio": "Jaú",
+  "uf": "SP",
+  "codigo_ibge": "3525300",
+  "simbolos": {
+    "brasao": {
+      "arquivo": "brasao.svg",
+      "rotulo": "Colorido",
+      "variacoes": [],
+      "instituido_por": "Lei Municipal nº 1.259/1968",
+      "fonte_oficial": "https://jau.sp.gov.br/sobre-jahu/simbolos",
+      "vetorizacao": {
+        "autor": "NBS Sistemas",
+        "licenca": null,
+        "origem": "https://jau.sp.gov.br/uploads/paginasgereciadas/texto/banco_de_imagens/1745935324_brasao-jahu.png"
+      },
+      "observacao": "Instituído originalmente pela Lei Municipal nº 77/1949. Vetorização automática a partir de imagem rasterizada oficial, pode conter imperfeições.",
+      "atualizado_em": "2026-11-12"
+    }
+  }
+}
